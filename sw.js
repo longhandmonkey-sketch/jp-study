@@ -1,6 +1,6 @@
 /* 離線核心：安裝時抓齊所有檔案，之後一律先用快取。沒有任何對外請求。 */
-const VERSION = '2cdbae20eb1a';
-const FILES = ["./apple-touch-icon.png","./assets/index-3uGPTw3l.css","./assets/index-Cqxetegs.js","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest"];
+const VERSION = '4dbeff33da04';
+const FILES = ["./apple-touch-icon.png","./assets/index-C9ji0RJG.css","./assets/index-h-gqeHSt.js","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest"];
 const CACHE = 'app-' + VERSION;
 self.addEventListener('install', (e) => {
   // 任何一個檔案失敗，整個安裝就失敗，舊版繼續服務，不會出現半套離線
