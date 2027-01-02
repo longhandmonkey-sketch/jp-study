@@ -1,3 +1,11 @@
+語音
+本 App 的錄音由 VOICEVOX 合成：VOICEVOX:四国めたん、VOICEVOX:玄野武宏（CV:ガロ）
+使用規約：https://voicevox.hiroshiba.jp/term/ 、https://zunko.jp/con_ongen_kiyaku.html 、https://www.virvoxproject.com/
+錄音檔（voice/）只供本 App 播放。若要另外使用，請自行遵守上述規約；不可用來訓練 AI 或語音合成模型。
+
+-----------------------------------------------------------
+
+筆順
 本 App 的假名筆順圖取自 strokesvg：https://github.com/zhengkyl/strokesvg
 
 NOTICE
